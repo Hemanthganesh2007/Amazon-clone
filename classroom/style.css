@@ -1,0 +1,227 @@
+.navbar{margin:0;
+  height:60px;
+  background-color:#0f1111;
+  display:flex;
+ font-family:Arial, Helvetica, sans-serif;
+  align-items:center;
+  justify-content:space-evenly;
+color:white;
+/* position: fixed; */
+}
+.logo{
+  background-image:url(amazon.logo.png);
+  background-size:cover;
+  width:114px;
+  height:50px;
+  
+}
+.logo:hover{
+  border:1.5px solid rgb(215, 206, 206);border-radius:4px;
+}
+
+.address{
+  align-items:center;
+  width:90px;
+  height:33px;
+  border-radius:4px;
+  justify-content:center;
+}
+.firstadd{
+  font-size:13px;
+color:rgb(232, 232, 232);
+margin-left:18px;
+margin-top:0px;
+margin-bottom:0px;
+padding:0;
+}
+.secondadd{
+  font-size:14px;
+  padding:0;
+  margin:0;
+}
+.all{
+  border-top-left-radius: 4px;
+  border-bottom-left-radius: 4px;
+  height:40px;
+  width:45px;
+}
+.bar{
+  height:37px;
+  width:500px;
+  padding: 0px 0px 0px 0px;
+}.magni{
+  height:36px;
+  width:45px;
+  font-size: 28px;
+  background-color: rgb(255, 166, 0);
+  border-top-right-radius: 4px;
+  border-bottom-right-radius: 4px;
+  color: black;
+  padding-left: 5px;
+  padding-top: 5px;
+}.search{
+  display:flex;
+  align-items: center;
+
+}
+.magni:hover{
+  background-color: rgb(255, 81, 0);
+}
+.secondline{
+  font-size:14px;
+  padding:0;
+  margin:0;
+font-weight: 700;
+}span{
+  font-size:13px;
+  color:rgb(236, 226, 226)
+}p{
+  margin:0;
+  padding:0;
+}.search:hover{
+    border:3px solid rgb(255, 119, 0);
+    border-radius: 4px;
+  }.navbar div:hover{
+    border:1.5px solid rgb(215, 206, 206);border-radius:4px
+  }.icon{
+    display: flex;
+  }
+  .cart i{
+    font-size: 28px;
+  }.cart{
+    font-size:14px;
+    font-weight: 600;
+  }.panel{margin:0;
+  height:40px;
+  background-color:#222f3d;
+  display:flex;
+ font-family:Arial, Helvetica, sans-serif;
+  align-items:center;
+color:white;}
+.panel p{
+  margin-right:20px;
+}
+.panel p:hover{
+  border:1.5px solid rgb(215, 206, 206);border-radius:4px;
+  padding:5px;
+}.image1{
+  background-image:url(firstimage.jpg);
+  background-size: cover;
+  height:350px;
+  justify-content: center;
+  display: flex;
+  align-items: flex-end;
+}.para{
+  background-color: white;
+  color:black;
+  width:96.8%;
+  height:30px;
+  align-items: center;
+  justify-content: center;
+ display: flex;
+ margin-bottom: 20px;
+}
+.para a{
+  color:rgb(183, 0, 255);
+}
+.box{
+  background-color: white;
+  display: flex;
+  justify-content:center;
+  height:400px;
+  width:23%;
+  margin-bottom: 20px;
+  /* border: 2px solid black; */
+  padding: 20px 0px 15px; 
+}
+.boxes{
+  display:flex;
+  flex-wrap: wrap;
+  justify-content: space-evenly;
+  background-color: #cc80ff;
+}
+.image2{
+   height:305px;
+  width: 300px; 
+  background-size:cover;
+background-repeat:no-repeat;
+
+}
+.box1{
+  margin-left: 10px;
+  margin-right: 10px;
+}.box1 p{
+  padding-top: 10px; 
+color:#2161A1;
+}
+.box1 h2{
+  padding: 0px;
+}
+.footer{
+  margin-top: 15px;
+}
+.footerpannel1{
+  background-color: #37475a;
+  color:white;
+  height:50px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 14px;
+}
+.pannel2{
+  background-color: #222f3d;
+color:white;
+height:450px;
+display: flex;
+justify-content: space-evenly;
+}
+ul{
+  margin-top:20px;
+}
+ul  a{
+  display:block;
+  font-size: 13px;
+  margin-top: 10px;
+  color:#dddddd;
+ /* text-decoration:underline; */
+}
+a:hover{
+  text-decoration:underline;
+}
+.pannel3{
+   background-color: black;
+color:white;
+border-top: 0.5px solid white;
+height:80px;
+display: flex;
+justify-content: center;
+align-items: center;
+}
+.pannel3 button{
+  background-color: black;
+  color:white;
+margin-left: 15px;
+font-size: 16px;
+border: 1.5px solid whitesmoke;
+}
+.pannel3 select{
+  background-color: #0f1111;
+  color:white;
+margin-left: 20px;
+font-size: 16px;
+}
+.pannel4{
+   background-color:  #0f1111;
+color:white;
+justify-content: center;}
+.pannel4 a{
+  margin-left: 15px;
+}.lastpara{
+  display: flex;
+  justify-content: center;
+}
+.last{
+  display: flex;
+  justify-content: center;
+}
